@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-24T00:40:56.826722+00:00",
-  "total_bills_tracked": 177,
+  "generated_at": "2026-12-01T03:40:48.458654+00:00",
+  "total_bills_tracked": 179,
   "lifecycle_counts": {
-    "active": 177,
+    "active": 179,
     "passed": 0,
     "dead": 0
   },
-  "flagged_count": 25,
+  "flagged_count": 27,
   "high_priority_count": 24,
   "high_priority_bill_numbers": [
     "HB1011",

@@ -1,11 +1,11 @@
 # Legislative Watch — Weekly Digest
-_Generated 2026-11-24T00:40:56.826722+00:00_
+_Generated 2026-12-01T03:40:48.458654+00:00_
 
-**177 bills tracked** — 177 active, 0 passed, 0 dead
+**179 bills tracked** — 179 active, 0 passed, 0 dead
 
-**25 bill(s)** have at least one candidate conflict flag against the current code corpus. **24** are priority 3+ and worth reading first.
+**27 bill(s)** have at least one candidate conflict flag against the current code corpus. **24** are priority 3+ and worth reading first.
 
-**25 flagged bill(s) still need the manual LLM upgrade pass** for real conflict analysis (the free pre-screen only found candidate matches, not verdicts): HB1011, HB113, HB1149, HB1261, HB1273, HB180, HB281, HB338, HB530, HB605, HB706, HB743, HB801, HB878, SB179, SB296, SB313, SB338, SB339, SB34 (+5 more)
+**27 flagged bill(s) still need the manual LLM upgrade pass** for real conflict analysis (the free pre-screen only found candidate matches, not verdicts): HB1011, HB113, HB1149, HB1261, HB1273, HB1283, HB1285, HB180, HB281, HB338, HB530, HB605, HB706, HB743, HB801, HB878, SB179, SB296, SB313, SB338 (+7 more)
 
 Run: `python upgrade_flagged_bills.py --session 90 --min-priority 4 --relevant-titles-only`
 
@@ -297,6 +297,8 @@ Run: `python upgrade_flagged_bills.py --session 90 --min-priority 4 --relevant-t
 | SB296 | Relating to the siting, construction, permitting, and operat… | active | 3 | 8 |
 | SB338 | Relating to data centers. | active | 3 | 24 |
 | SB34 | Relating to county authority to regulate the development of … | active | 3 | 23 |
+| HB1283 | Relating to the exercise of the power of eminent domain by a… | active | 2 | 8 |
+| HB1285 | Relating to seller's disclosures regarding flooding and othe… | active | 2 | 8 |
 | SB85 | Relating to the purposes for which the Texas Water Developme… | active | 2 | 8 |
 
 ---

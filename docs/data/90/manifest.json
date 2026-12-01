@@ -1,5 +1,29 @@
 [
   {
+    "bill_id": 2164500,
+    "bill_number": "HB1283",
+    "title": "Relating to the exercise of the power of eminent domain by a political subdivision to acquire property outside the political subdivision's boundaries.",
+    "lifecycle": "active",
+    "stage": "introduced",
+    "legiscan_status": "1",
+    "last_action": "Filed",
+    "last_action_date": "2026-11-24",
+    "overall_severity": 2,
+    "scope": "needs_manual_review"
+  },
+  {
+    "bill_id": 2164506,
+    "bill_number": "HB1285",
+    "title": "Relating to seller's disclosures regarding flooding and other water-related issues with respect to residential real property.",
+    "lifecycle": "active",
+    "stage": "introduced",
+    "legiscan_status": "1",
+    "last_action": "Filed",
+    "last_action_date": "2026-11-24",
+    "overall_severity": 2,
+    "scope": "needs_manual_review"
+  },
+  {
     "bill_id": 2164259,
     "bill_number": "HB1261",
     "title": "Relating to the exercise of eminent domain for a demonstrated public necessity; limiting certain condemnation powers; requiring independent review, public hearings and county elections, enhanced compensation, repurchase rights, and revenue accounting; providing court review, injunctive relief, recovery of costs, and enforcement; contingent in part on a constitutional amendment.",
