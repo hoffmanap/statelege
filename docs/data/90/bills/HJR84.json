@@ -1,0 +1,169 @@
+{
+  "bill_id": 2166465,
+  "bill_number": "HJR84",
+  "title": "Proposing a constitutional amendment establishing the Texas Redistricting Commission to redistrict the Texas Legislature and Texas congressional districts and revising procedures for redistricting.",
+  "lifecycle": "active",
+  "legiscan_status": "1",
+  "legiscan_url": "https://legiscan.com/TX/bill/HJR84/2027",
+  "progress": [
+    {
+      "date": "2026-12-07",
+      "action": "Filed",
+      "chamber": "H",
+      "chamber_id": 91,
+      "importance": 1
+    }
+  ],
+  "conflicts": [
+    {
+      "bill_section": "SECTION 1.",
+      "bill_text_excerpt": "SECTION 1. Article III, Texas Constitution, is amended by adding Section 28a to read as follows: Sec. 28a. (a) The Texas Redistricting Commission exercises the legislative authority of this state to adopt redistricting plans for the election of the Texas House of Representatives, the Texas Senate, and the members of the United States House of Representatives elected from this state. Districts for ",
+      "bill_numbers_found": [
+        "2.5 percent"
+      ],
+      "code_section": "20.04.150",
+      "code_text_excerpt": "Procedure\n20.04.150\u00a0Procedure.\nA.\tAn application for detailed site development plan shall be prepared in accordance with the specifications outlined in Section 20.04.160, except where the development is for apartments, or mixed-use residential development that meet all minimum requirements set forth in Chapter 20.12 (Density and Dimensional Standards) and Section 20.10.363, a detailed site develop",
+      "code_numbers_found": [],
+      "shared_categories": [
+        "design_review"
+      ],
+      "priority": 5,
+      "rule_confidence": "medium",
+      "needs_manual_review": true,
+      "conflict_type": "flagged_for_review",
+      "retrieval_similarity": 0.23
+    },
+    {
+      "bill_section": "SECTION 1.",
+      "bill_text_excerpt": "SECTION 1. Article III, Texas Constitution, is amended by adding Section 28a to read as follows: Sec. 28a. (a) The Texas Redistricting Commission exercises the legislative authority of this state to adopt redistricting plans for the election of the Texas House of Representatives, the Texas Senate, and the members of the United States House of Representatives elected from this state. Districts for ",
+      "bill_numbers_found": [
+        "2.5 percent"
+      ],
+      "code_section": "20.10.360",
+      "code_text_excerpt": "Mixed-use development\n20.10.360\u00a0Mixed-use development.\nWhere section 20.10.363 (Mixed-Use Residential or Apartment Development) applies, it supersedes any requirements under 20.10.360 that may be in conflict.\nA.\tSpecial Development (S-D).\n1.\tDesign Requirements\u2014Open Space and Recreation Area. The amount and arrangement of open space and recreation area should be in accord with standards of the com",
+      "code_numbers_found": [],
+      "shared_categories": [
+        "design_review"
+      ],
+      "priority": 5,
+      "rule_confidence": "medium",
+      "needs_manual_review": true,
+      "conflict_type": "flagged_for_review",
+      "retrieval_similarity": 0.159
+    },
+    {
+      "bill_section": "SECTION 1.",
+      "bill_text_excerpt": "SECTION 1. Article III, Texas Constitution, is amended by adding Section 28a to read as follows: Sec. 28a. (a) The Texas Redistricting Commission exercises the legislative authority of this state to adopt redistricting plans for the election of the Texas House of Representatives, the Texas Senate, and the members of the United States House of Representatives elected from this state. Districts for ",
+      "bill_numbers_found": [
+        "2.5 percent"
+      ],
+      "code_section": "20.10.400",
+      "code_text_excerpt": "Neighborhood conservancy overlay\n20.10.400\u00a0Neighborhood conservancy overlay.\nA.\tPurpose. The purpose of a neighborhood conservancy overlay (NCO) is to regulate the construction, reconstruction, renovation and alteration of buildings and other structures in designated places and areas of historic, cultural, or architectural importance and significance within the city. These designated places and ar",
+      "code_numbers_found": [],
+      "shared_categories": [
+        "design_review"
+      ],
+      "priority": 5,
+      "rule_confidence": "medium",
+      "needs_manual_review": true,
+      "conflict_type": "flagged_for_review",
+      "retrieval_similarity": 0.159
+    },
+    {
+      "bill_section": "SECTION 1.",
+      "bill_text_excerpt": "SECTION 1. Article III, Texas Constitution, is amended by adding Section 28a to read as follows: Sec. 28a. (a) The Texas Redistricting Commission exercises the legislative authority of this state to adopt redistricting plans for the election of the Texas House of Representatives, the Texas Senate, and the members of the United States House of Representatives elected from this state. Districts for ",
+      "bill_numbers_found": [
+        "2.5 percent"
+      ],
+      "code_section": "20.10.145",
+      "code_text_excerpt": "Civic buildings, public spaces, and educational facilities\n20.10.145\u00a0Civic buildings, public spaces, and educational facilities.\nAny civic building, public space, and/or educational facilities as defined in this title shall conform to, in addition to all other applicable code provisions, the development standards set forth herein.\nA.\tFor purposes of this ordinance, a civic building and/or public s",
+      "code_numbers_found": [],
+      "shared_categories": [
+        "design_review"
+      ],
+      "priority": 5,
+      "rule_confidence": "medium",
+      "needs_manual_review": true,
+      "conflict_type": "flagged_for_review",
+      "retrieval_similarity": 0.136
+    },
+    {
+      "bill_section": "SECTION 1.",
+      "bill_text_excerpt": "SECTION 1. Article III, Texas Constitution, is amended by adding Section 28a to read as follows: Sec. 28a. (a) The Texas Redistricting Commission exercises the legislative authority of this state to adopt redistricting plans for the election of the Texas House of Representatives, the Texas Senate, and the members of the United States House of Representatives elected from this state. Districts for ",
+      "bill_numbers_found": [
+        "2.5 percent"
+      ],
+      "code_section": "19.23.040",
+      "code_text_excerpt": "Lots\u2014Determination and regulation of size\n19.23.040\u00a0Lots\u2014Determination and regulation of size.\nA.\tZoning Lot District Requirements, if Applicable. Lots shall conform to the minimum requirements of the established zoning district in which they are located, if located within the city's corporate limits. For small lot development as defined in El Paso City Code Title 20, the development shall meet th",
+      "code_numbers_found": [],
+      "shared_categories": [
+        "design_review"
+      ],
+      "priority": 5,
+      "rule_confidence": "medium",
+      "needs_manual_review": true,
+      "conflict_type": "flagged_for_review",
+      "retrieval_similarity": 0.131
+    },
+    {
+      "bill_section": "SECTION 1.",
+      "bill_text_excerpt": "SECTION 1. Article III, Texas Constitution, is amended by adding Section 28a to read as follows: Sec. 28a. (a) The Texas Redistricting Commission exercises the legislative authority of this state to adopt redistricting plans for the election of the Texas House of Representatives, the Texas Senate, and the members of the United States House of Representatives elected from this state. Districts for ",
+      "bill_numbers_found": [
+        "2.5 percent"
+      ],
+      "code_section": "20.20.080",
+      "code_text_excerpt": "Alterations and changes to landmarks and H-overlay properties\n20.20.080\u00a0Alterations and changes to landmarks and H-overlay properties.\nA.\tNo person or entity shall construct, reconstruct, alter, change, remove, demolish, or fail to maintain, any of the following, unless a certificate of appropriateness or a certificate of demolition has been approved by the HLC or approval granted through administ",
+      "code_numbers_found": [],
+      "shared_categories": [
+        "design_review"
+      ],
+      "priority": 5,
+      "rule_confidence": "medium",
+      "needs_manual_review": true,
+      "conflict_type": "flagged_for_review",
+      "retrieval_similarity": 0.12
+    },
+    {
+      "bill_section": "SECTION 1.",
+      "bill_text_excerpt": "SECTION 1. Article III, Texas Constitution, is amended by adding Section 28a to read as follows: Sec. 28a. (a) The Texas Redistricting Commission exercises the legislative authority of this state to adopt redistricting plans for the election of the Texas House of Representatives, the Texas Senate, and the members of the United States House of Representatives elected from this state. Districts for ",
+      "bill_numbers_found": [
+        "2.5 percent"
+      ],
+      "code_section": "20.10.370",
+      "code_text_excerpt": "Mountain development\n20.10.370\u00a0Mountain development.\nA.\tPurpose. The purpose of these regulations is to promote the following city objectives within mountain development areas:\n1.\tTo protect significant natural features of the mountain development area and preserve the city's unique visual setting as part of the comprehensive plan;\n2.\tTo provide an alternative approach to conventional flat land de",
+      "code_numbers_found": [],
+      "shared_categories": [
+        "design_review"
+      ],
+      "priority": 5,
+      "rule_confidence": "medium",
+      "needs_manual_review": true,
+      "conflict_type": "flagged_for_review",
+      "retrieval_similarity": 0.113
+    },
+    {
+      "bill_section": "SECTION 1.",
+      "bill_text_excerpt": "SECTION 1. Article III, Texas Constitution, is amended by adding Section 28a to read as follows: Sec. 28a. (a) The Texas Redistricting Commission exercises the legislative authority of this state to adopt redistricting plans for the election of the Texas House of Representatives, the Texas Senate, and the members of the United States House of Representatives elected from this state. Districts for ",
+      "bill_numbers_found": [
+        "2.5 percent"
+      ],
+      "code_section": "20.18.480",
+      "code_text_excerpt": "Historic overlay zones, historic districts and designated significant landmarks\n20.18.480\u00a0Historic overlay zones, historic districts and designated significant landmarks.\nA.\tHome occupation signs shall comply with the following requirements:\n1.\tPermit required: no;\n2.\tMaximum number: one per dwelling;\n3.\tMaximum sign area: one square foot;\n4.\tPlacement: no portion of the sign shall project more th",
+      "code_numbers_found": [],
+      "shared_categories": [
+        "design_review"
+      ],
+      "priority": 5,
+      "rule_confidence": "medium",
+      "needs_manual_review": true,
+      "conflict_type": "flagged_for_review",
+      "retrieval_similarity": 0.104
+    }
+  ],
+  "gaps": [],
+  "overall_severity": 5,
+  "scope": "needs_manual_review",
+  "last_action": "Filed",
+  "last_action_date": "2026-12-07",
+  "scoring_method": "rule_based_prescreen"
+}

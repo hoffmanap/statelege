@@ -1,0 +1,217 @@
+{
+  "bill_id": 2166475,
+  "bill_number": "HJR85",
+  "title": "Proposing a constitutional amendment providing that a residence homestead is not subject to seizure or sale for delinquent ad valorem taxes.",
+  "lifecycle": "active",
+  "legiscan_status": "1",
+  "legiscan_url": "https://legiscan.com/TX/bill/HJR85/2027",
+  "progress": [
+    {
+      "date": "2026-12-07",
+      "action": "Filed",
+      "chamber": "H",
+      "chamber_id": 91,
+      "importance": 1
+    }
+  ],
+  "conflicts": [
+    {
+      "bill_section": "SECTION 3.",
+      "bill_text_excerpt": "SECTION 3. Sections 50(a), (e), (f), (f-1), (g), (h), (i), (j), (k), (q), (r), (t), and (u), Article XVI, Texas Constitution, are amended to read as follows: (a) The homestead of a family, or of a single adult person, shall be, and is hereby protected from forced sale, for the payment of all debts except for: (1) the purchase money thereof, or a part of such purchase money; (2) [ the taxes due the",
+      "bill_numbers_found": [
+        "80 percent",
+        "80 percent",
+        "80 PERCENT",
+        "2 PERCENT",
+        "80 PERCENT",
+        "80 PERCENT",
+        "80 PERCENT"
+      ],
+      "code_section": "19.13.020",
+      "code_text_excerpt": "The El Paso Water Utilities Wastewater System\n19.13.020\u00a0The El Paso Water Utilities Wastewater System.\nA.\tExtension. Extension of the EPWU wastewater system shall be required for any subdivision within city limits. Extension of municipal wastewater lines shall be done in accordance with adopted policies and rules and regulations of the EPWU/PSB.\nB.\tDesign Requirements. Where wastewater is to be pr",
+      "code_numbers_found": [],
+      "shared_categories": [
+        "design_review"
+      ],
+      "priority": 5,
+      "rule_confidence": "medium",
+      "needs_manual_review": true,
+      "conflict_type": "flagged_for_review",
+      "retrieval_similarity": 0.1
+    },
+    {
+      "bill_section": "SECTION 3.",
+      "bill_text_excerpt": "SECTION 3. Sections 50(a), (e), (f), (f-1), (g), (h), (i), (j), (k), (q), (r), (t), and (u), Article XVI, Texas Constitution, are amended to read as follows: (a) The homestead of a family, or of a single adult person, shall be, and is hereby protected from forced sale, for the payment of all debts except for: (1) the purchase money thereof, or a part of such purchase money; (2) [ the taxes due the",
+      "bill_numbers_found": [
+        "80 percent",
+        "80 percent",
+        "80 PERCENT",
+        "2 PERCENT",
+        "80 PERCENT",
+        "80 PERCENT",
+        "80 PERCENT"
+      ],
+      "code_section": "20.18.500",
+      "code_text_excerpt": "Temporary on-premises signs\n20.18.500\u00a0Temporary on-premises signs.\nA.\tTemporary real estate signs shall comply with the following requirements:\n1.\tPermit required: no;\n2.\tMaximum number: no maximum, a minimum of fifty feet is required between each sign;\n3.\tMaximum sign area: thirty-two square feet for C-1, C-2, C-3, C-4, C-5, Q, M-1, M-2 and M-3 districts; six square feet for all other districts, ",
+      "code_numbers_found": [],
+      "shared_categories": [
+        "design_review"
+      ],
+      "priority": 5,
+      "rule_confidence": "medium",
+      "needs_manual_review": true,
+      "conflict_type": "flagged_for_review",
+      "retrieval_similarity": 0.093
+    },
+    {
+      "bill_section": "SECTION 3.",
+      "bill_text_excerpt": "SECTION 3. Sections 50(a), (e), (f), (f-1), (g), (h), (i), (j), (k), (q), (r), (t), and (u), Article XVI, Texas Constitution, are amended to read as follows: (a) The homestead of a family, or of a single adult person, shall be, and is hereby protected from forced sale, for the payment of all debts except for: (1) the purchase money thereof, or a part of such purchase money; (2) [ the taxes due the",
+      "bill_numbers_found": [
+        "80 percent",
+        "80 percent",
+        "80 PERCENT",
+        "2 PERCENT",
+        "80 PERCENT",
+        "80 PERCENT",
+        "80 PERCENT"
+      ],
+      "code_section": "20.20.080",
+      "code_text_excerpt": "Alterations and changes to landmarks and H-overlay properties\n20.20.080\u00a0Alterations and changes to landmarks and H-overlay properties.\nA.\tNo person or entity shall construct, reconstruct, alter, change, remove, demolish, or fail to maintain, any of the following, unless a certificate of appropriateness or a certificate of demolition has been approved by the HLC or approval granted through administ",
+      "code_numbers_found": [],
+      "shared_categories": [
+        "design_review"
+      ],
+      "priority": 5,
+      "rule_confidence": "medium",
+      "needs_manual_review": true,
+      "conflict_type": "flagged_for_review",
+      "retrieval_similarity": 0.085
+    },
+    {
+      "bill_section": "SECTION 3.",
+      "bill_text_excerpt": "SECTION 3. Sections 50(a), (e), (f), (f-1), (g), (h), (i), (j), (k), (q), (r), (t), and (u), Article XVI, Texas Constitution, are amended to read as follows: (a) The homestead of a family, or of a single adult person, shall be, and is hereby protected from forced sale, for the payment of all debts except for: (1) the purchase money thereof, or a part of such purchase money; (2) [ the taxes due the",
+      "bill_numbers_found": [
+        "80 percent",
+        "80 percent",
+        "80 PERCENT",
+        "2 PERCENT",
+        "80 PERCENT",
+        "80 PERCENT",
+        "80 PERCENT"
+      ],
+      "code_section": "19.15.150",
+      "code_text_excerpt": "Private streets\n19.15.150\u00a0Private streets.\nA.\tPermitted Only as Local Street. Private streets shall require approval as an exception at the time of preliminary plat approval by the city plan commission in accordance with this title. No streets or thoroughfares shown on the adopted thoroughfare plan may be a nonpublic street. Construction and development of private streets shall meet the standards ",
+      "code_numbers_found": [],
+      "shared_categories": [
+        "design_review"
+      ],
+      "priority": 5,
+      "rule_confidence": "medium",
+      "needs_manual_review": true,
+      "conflict_type": "flagged_for_review",
+      "retrieval_similarity": 0.084
+    },
+    {
+      "bill_section": "SECTION 3.",
+      "bill_text_excerpt": "SECTION 3. Sections 50(a), (e), (f), (f-1), (g), (h), (i), (j), (k), (q), (r), (t), and (u), Article XVI, Texas Constitution, are amended to read as follows: (a) The homestead of a family, or of a single adult person, shall be, and is hereby protected from forced sale, for the payment of all debts except for: (1) the purchase money thereof, or a part of such purchase money; (2) [ the taxes due the",
+      "bill_numbers_found": [
+        "80 percent",
+        "80 percent",
+        "80 PERCENT",
+        "2 PERCENT",
+        "80 PERCENT",
+        "80 PERCENT",
+        "80 PERCENT"
+      ],
+      "code_section": "20.18.420",
+      "code_text_excerpt": "A-1, A-2, A-3, A-4, A-M, PR-I, PR-II and SRR districts\n20.18.420\u00a0A-1, A-2, A-3, A-4, A-M, PR-I, PR-II and SRR districts.\nA.\tHome occupation signs shall comply with the following requirements:\n1.\tPermit required: no;\n2.\tMaximum number: one per dwelling;\n3.\tMaximum sign area: one square foot;\n4.\tPlacement: not projecting more than two inches beyond the face of the building;\n5.\tIllumination: not perm",
+      "code_numbers_found": [],
+      "shared_categories": [
+        "design_review"
+      ],
+      "priority": 5,
+      "rule_confidence": "medium",
+      "needs_manual_review": true,
+      "conflict_type": "flagged_for_review",
+      "retrieval_similarity": 0.083
+    },
+    {
+      "bill_section": "SECTION 3.",
+      "bill_text_excerpt": "SECTION 3. Sections 50(a), (e), (f), (f-1), (g), (h), (i), (j), (k), (q), (r), (t), and (u), Article XVI, Texas Constitution, are amended to read as follows: (a) The homestead of a family, or of a single adult person, shall be, and is hereby protected from forced sale, for the payment of all debts except for: (1) the purchase money thereof, or a part of such purchase money; (2) [ the taxes due the",
+      "bill_numbers_found": [
+        "80 percent",
+        "80 percent",
+        "80 PERCENT",
+        "2 PERCENT",
+        "80 PERCENT",
+        "80 PERCENT",
+        "80 PERCENT"
+      ],
+      "code_section": "20.10.680",
+      "code_text_excerpt": "Temporary uses\n20.10.680\u00a0Temporary uses.\nA.\tIntent and purpose. The intent of this section is to accommodate reasonable requests for interim or temporary uses when such activities are desirable for the community, or are temporarily required in the process of establishing a permitted use or constructing a public facility. Temporary uses allowed under this section shall be consistent with the health",
+      "code_numbers_found": [],
+      "shared_categories": [
+        "design_review"
+      ],
+      "priority": 5,
+      "rule_confidence": "medium",
+      "needs_manual_review": true,
+      "conflict_type": "flagged_for_review",
+      "retrieval_similarity": 0.08
+    },
+    {
+      "bill_section": "SECTION 3.",
+      "bill_text_excerpt": "SECTION 3. Sections 50(a), (e), (f), (f-1), (g), (h), (i), (j), (k), (q), (r), (t), and (u), Article XVI, Texas Constitution, are amended to read as follows: (a) The homestead of a family, or of a single adult person, shall be, and is hereby protected from forced sale, for the payment of all debts except for: (1) the purchase money thereof, or a part of such purchase money; (2) [ the taxes due the",
+      "bill_numbers_found": [
+        "80 percent",
+        "80 percent",
+        "80 PERCENT",
+        "2 PERCENT",
+        "80 PERCENT",
+        "80 PERCENT",
+        "80 PERCENT"
+      ],
+      "code_section": "20.10.400",
+      "code_text_excerpt": "Neighborhood conservancy overlay\n20.10.400\u00a0Neighborhood conservancy overlay.\nA.\tPurpose. The purpose of a neighborhood conservancy overlay (NCO) is to regulate the construction, reconstruction, renovation and alteration of buildings and other structures in designated places and areas of historic, cultural, or architectural importance and significance within the city. These designated places and ar",
+      "code_numbers_found": [],
+      "shared_categories": [
+        "design_review"
+      ],
+      "priority": 5,
+      "rule_confidence": "medium",
+      "needs_manual_review": true,
+      "conflict_type": "flagged_for_review",
+      "retrieval_similarity": 0.08
+    },
+    {
+      "bill_section": "SECTION 3.",
+      "bill_text_excerpt": "SECTION 3. Sections 50(a), (e), (f), (f-1), (g), (h), (i), (j), (k), (q), (r), (t), and (u), Article XVI, Texas Constitution, are amended to read as follows: (a) The homestead of a family, or of a single adult person, shall be, and is hereby protected from forced sale, for the payment of all debts except for: (1) the purchase money thereof, or a part of such purchase money; (2) [ the taxes due the",
+      "bill_numbers_found": [
+        "80 percent",
+        "80 percent",
+        "80 PERCENT",
+        "2 PERCENT",
+        "80 PERCENT",
+        "80 PERCENT",
+        "80 PERCENT"
+      ],
+      "code_section": "20.18.430",
+      "code_text_excerpt": "A-O, A-3/O and S-D districts\n20.18.430\u00a0A-O, A-3/O and S-D districts.\nA.\tHome occupation signs shall comply with the following requirements:\n1.\tPermit required: no;\n2.\tMaximum number: one per dwelling;\n3.\tMaximum sign area: one square foot;\n4.\tPlacement: not projecting more than two inches beyond the face of the building;\n5.\tIllumination: not permitted;\n6.\tAdditional standards: shall only indicate ",
+      "code_numbers_found": [],
+      "shared_categories": [
+        "design_review"
+      ],
+      "priority": 5,
+      "rule_confidence": "medium",
+      "needs_manual_review": true,
+      "conflict_type": "flagged_for_review",
+      "retrieval_similarity": 0.079
+    }
+  ],
+  "gaps": [],
+  "overall_severity": 5,
+  "scope": "needs_manual_review",
+  "last_action": "Filed",
+  "last_action_date": "2026-12-07",
+  "scoring_method": "rule_based_prescreen"
+}

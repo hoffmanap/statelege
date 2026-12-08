@@ -1,0 +1,24 @@
+{
+  "bill_id": 2164763,
+  "bill_number": "HB1321",
+  "title": "Relating to the transfer and statutory novation of insurance policies from a transferring insurer to an assuming insurer through an insurance business transfer plan; authorizing fees.",
+  "lifecycle": "active",
+  "legiscan_status": "1",
+  "legiscan_url": "https://legiscan.com/TX/bill/HB1321/2027",
+  "progress": [
+    {
+      "date": "2026-12-01",
+      "action": "Filed",
+      "chamber": "H",
+      "chamber_id": 91,
+      "importance": 1
+    }
+  ],
+  "conflicts": [],
+  "gaps": [],
+  "overall_severity": null,
+  "scope": null,
+  "last_action": "Filed",
+  "last_action_date": "2026-12-01",
+  "scoring_method": "rule_based_prescreen"
+}

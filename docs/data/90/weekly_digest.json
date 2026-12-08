@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-01T03:40:48.458654+00:00",
-  "total_bills_tracked": 179,
+  "generated_at": "2026-12-08T02:52:25.348683+00:00",
+  "total_bills_tracked": 197,
   "lifecycle_counts": {
-    "active": 179,
+    "active": 197,
     "passed": 0,
     "dead": 0
   },
-  "flagged_count": 27,
-  "high_priority_count": 24,
+  "flagged_count": 31,
+  "high_priority_count": 28,
   "high_priority_bill_numbers": [
     "HB1011",
     "HB113",
@@ -19,6 +19,8 @@
     "HB743",
     "HB801",
     "HB878",
+    "HJR84",
+    "HJR85",
     "SB313",
     "SB339",
     "SB362",
@@ -27,6 +29,8 @@
     "SB98",
     "HB1261",
     "HB1273",
+    "HB1340",
+    "HB1360",
     "HB338",
     "HB706",
     "SB179",

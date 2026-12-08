@@ -1,11 +1,11 @@
 # Legislative Watch — Weekly Digest
-_Generated 2026-12-01T03:40:48.458654+00:00_
+_Generated 2026-12-08T02:52:25.348683+00:00_
 
-**179 bills tracked** — 179 active, 0 passed, 0 dead
+**197 bills tracked** — 197 active, 0 passed, 0 dead
 
-**27 bill(s)** have at least one candidate conflict flag against the current code corpus. **24** are priority 3+ and worth reading first.
+**31 bill(s)** have at least one candidate conflict flag against the current code corpus. **28** are priority 3+ and worth reading first.
 
-**27 flagged bill(s) still need the manual LLM upgrade pass** for real conflict analysis (the free pre-screen only found candidate matches, not verdicts): HB1011, HB113, HB1149, HB1261, HB1273, HB1283, HB1285, HB180, HB281, HB338, HB530, HB605, HB706, HB743, HB801, HB878, SB179, SB296, SB313, SB338 (+7 more)
+**31 flagged bill(s) still need the manual LLM upgrade pass** for real conflict analysis (the free pre-screen only found candidate matches, not verdicts): HB1011, HB113, HB1149, HB1261, HB1273, HB1283, HB1285, HB1340, HB1360, HB180, HB281, HB338, HB530, HB605, HB706, HB743, HB801, HB878, HJR84, HJR85 (+11 more)
 
 Run: `python upgrade_flagged_bills.py --session 90 --min-priority 4 --relevant-titles-only`
 
@@ -114,6 +114,28 @@ Run: `python upgrade_flagged_bills.py --session 90 --min-priority 4 --relevant-t
   - **Sec. 5.304. EXEMPTIONS.** &rarr; **20.10.035** _(priority 5, medium confidence, categories: owner_occupancy)_
   - **Sec. 5.304. EXEMPTIONS.** &rarr; **20.02.124** _(priority 5, medium confidence, categories: owner_occupancy)_
 
+### HJR84 — Proposing a constitutional amendment establishing the Texas Redistricting Commission to redistrict the Texas Legislature and Texas congressional districts and revising procedures for redistricting.
+- **Lifecycle:** active · **Overall priority:** 5 · **Last action:** Filed (2026-12-07)
+- [View on LegiScan](https://legiscan.com/TX/bill/HJR84/2027)
+
+  - **SECTION 1.** &rarr; **20.04.150** _(priority 5, medium confidence, categories: design_review)_
+  - **SECTION 1.** &rarr; **20.10.360** _(priority 5, medium confidence, categories: design_review)_
+  - **SECTION 1.** &rarr; **20.10.400** _(priority 5, medium confidence, categories: design_review)_
+  - **SECTION 1.** &rarr; **20.10.145** _(priority 5, medium confidence, categories: design_review)_
+  - **SECTION 1.** &rarr; **19.23.040** _(priority 5, medium confidence, categories: design_review)_
+  - _...and 3 more flag(s), see bill.html for full list_
+
+### HJR85 — Proposing a constitutional amendment providing that a residence homestead is not subject to seizure or sale for delinquent ad valorem taxes.
+- **Lifecycle:** active · **Overall priority:** 5 · **Last action:** Filed (2026-12-07)
+- [View on LegiScan](https://legiscan.com/TX/bill/HJR85/2027)
+
+  - **SECTION 3.** &rarr; **19.13.020** _(priority 5, medium confidence, categories: design_review)_
+  - **SECTION 3.** &rarr; **20.18.500** _(priority 5, medium confidence, categories: design_review)_
+  - **SECTION 3.** &rarr; **20.20.080** _(priority 5, medium confidence, categories: design_review)_
+  - **SECTION 3.** &rarr; **19.15.150** _(priority 5, medium confidence, categories: design_review)_
+  - **SECTION 3.** &rarr; **20.18.420** _(priority 5, medium confidence, categories: design_review)_
+  - _...and 3 more flag(s), see bill.html for full list_
+
 ### SB313 — Relating to a "Texas solution" to reforming and addressing issues related to the Medicaid program, including the creation of an alternative program designed to ensure health benefit plan coverage to certain low-income individuals through the private marketplace; requiring a fee.
 - **Lifecycle:** active · **Overall priority:** 5 · **Last action:** Filed (2026-11-10)
 - [View on LegiScan](https://legiscan.com/TX/bill/SB313/2027)
@@ -201,6 +223,27 @@ Run: `python upgrade_flagged_bills.py --session 90 --min-priority 4 --relevant-t
   - **Sec. 398.001. DEFINITIONS.** &rarr; **20.02.871** _(priority 3, medium confidence, categories: lot_size)_
   - _...and 3 more flag(s), see bill.html for full list_
 
+### HB1340 — Relating to the regulation by a municipality or property owners' association of food production on single-family residential lots.
+- **Lifecycle:** active · **Overall priority:** 3 · **Last action:** Filed (2026-12-02)
+- [View on LegiScan](https://legiscan.com/TX/bill/HB1340/2027)
+
+  - **Sec. 217.901. FOOD PRODUCTION ALLOWED ON SINGLE-FAMILY RESIDENTIAL LOT.** &rarr; **20.02.1164** _(priority 3, medium confidence, categories: setback)_
+  - **Sec. 217.901. FOOD PRODUCTION ALLOWED ON SINGLE-FAMILY RESIDENTIAL LOT.** &rarr; **Appendix B — A-3/0 / Other permitted uses, except as otherwise specified in this title** _(priority 3, high confidence, categories: setback, lot_size)_
+  - **Sec. 217.901. FOOD PRODUCTION ALLOWED ON SINGLE-FAMILY RESIDENTIAL LOT.** &rarr; **20.10.625** _(priority 3, high confidence, categories: setback, lot_size)_
+  - **Sec. 217.901. FOOD PRODUCTION ALLOWED ON SINGLE-FAMILY RESIDENTIAL LOT.** &rarr; **Appendix B — 4,000 square feet minimum per unit / ** _(priority 3, high confidence, categories: lot_size)_
+  - **Sec. 217.901. FOOD PRODUCTION ALLOWED ON SINGLE-FAMILY RESIDENTIAL LOT.** &rarr; **Appendix B — 4,000 square feet minimum per unit / ** _(priority 3, high confidence, categories: lot_size)_
+  - _...and 11 more flag(s), see bill.html for full list_
+
+### HB1360 — Relating to municipal regulation of certain affordable housing development projects on land owned by a religious organization.
+- **Lifecycle:** active · **Overall priority:** 3 · **Last action:** Filed (2026-12-02)
+- [View on LegiScan](https://legiscan.com/TX/bill/HB1360/2027)
+
+  - **Sec. 212.907. AFFORDABLE HOUSING PROJECT ON LAND OWNED BY RELIGIOUS ORGANIZATION.** &rarr; **20.12.050** _(priority 3, medium confidence, categories: permit_process)_
+  - **Sec. 212.907. AFFORDABLE HOUSING PROJECT ON LAND OWNED BY RELIGIOUS ORGANIZATION.** &rarr; **20.20.020** _(priority 3, medium confidence, categories: permit_process)_
+  - **Sec. 212.907. AFFORDABLE HOUSING PROJECT ON LAND OWNED BY RELIGIOUS ORGANIZATION.** &rarr; **19.26.020** _(priority 3, high confidence, categories: permit_process)_
+  - **Sec. 212.907. AFFORDABLE HOUSING PROJECT ON LAND OWNED BY RELIGIOUS ORGANIZATION.** &rarr; **20.10.240** _(priority 3, medium confidence, categories: permit_process)_
+  - **Sec. 212.907. AFFORDABLE HOUSING PROJECT ON LAND OWNED BY RELIGIOUS ORGANIZATION.** &rarr; **19.07.010** _(priority 3, medium confidence, categories: permit_process)_
+
 ### HB338 — Relating to reimbursement of infrastructure costs incurred by a developer of attainable housing developments by certain municipalities and counties.
 - **Lifecycle:** active · **Overall priority:** 3 · **Last action:** Filed (2026-11-09)
 - [View on LegiScan](https://legiscan.com/TX/bill/HB338/2027)
@@ -283,6 +326,8 @@ Run: `python upgrade_flagged_bills.py --session 90 --min-priority 4 --relevant-t
 | HB743 | Relating to the physician assistant licensure compact; autho… | active | 5 | 3 |
 | HB801 | Relating to building codes applicable in the unincorporated … | active | 5 | 3 |
 | HB878 | Relating to the acquisition of single-family homes in this s… | active | 5 | 3 |
+| HJR84 | Proposing a constitutional amendment establishing the Texas … | active | 5 | 8 |
+| HJR85 | Proposing a constitutional amendment providing that a reside… | active | 5 | 8 |
 | SB313 | Relating to a "Texas solution" to reforming and addressing i… | active | 5 | 8 |
 | SB339 | Relating to the authority of a county to regulate land use i… | active | 5 | 8 |
 | SB362 | Relating to the age of criminal responsibility and to certai… | active | 5 | 16 |
@@ -291,6 +336,8 @@ Run: `python upgrade_flagged_bills.py --session 90 --min-priority 4 --relevant-t
 | SB98 | Relating to public education and the public school finance s… | active | 5 | 8 |
 | HB1261 | Relating to the exercise of eminent domain for a demonstrate… | active | 3 | 5 |
 | HB1273 | Relating to the siting, construction, permitting, and operat… | active | 3 | 8 |
+| HB1340 | Relating to the regulation by a municipality or property own… | active | 3 | 16 |
+| HB1360 | Relating to municipal regulation of certain affordable housi… | active | 3 | 5 |
 | HB338 | Relating to reimbursement of infrastructure costs incurred b… | active | 3 | 8 |
 | HB706 | Relating to election and public hearing requirements before … | active | 3 | 8 |
 | SB179 | Relating to the applicability of certain laws to tiny homes … | active | 3 | 8 |
